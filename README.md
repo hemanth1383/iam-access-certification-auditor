@@ -9,6 +9,28 @@ It detects:
 - **Entitlement sprawl**: identities holding more entitlements than a threshold, plus a separate check for privileged entitlement sprawl
 - **Separation of Duties (SoD) conflicts**: identities holding both sides of a rule from a configurable YAML matrix
 
+## Architecture
+
+```mermaid
+flowchart LR
+    I["Identity export<br/>CSV or JSON"] --> L[iam_auditor/models.py]
+    E["Account and entitlement export<br/>CSV or JSON"] --> L
+    M[config/sod_matrix.yaml] --> S[iam_auditor/sod.py]
+    L --> C[iam_auditor/checks.py]
+    S --> C
+    subgraph Checks["Access review checks"]
+        C1[Orphaned accounts]
+        C2[Stale privileged accounts]
+        C3[Entitlement sprawl]
+        C4[Separation of Duties conflicts]
+    end
+    C --> Checks
+    Checks --> W[iam_auditor/report.py]
+    W --> MD[access_certification_report.md]
+    W --> CSV[access_certification_report.csv]
+    W -->|--fail-on-findings and findings exist| X[Exit code 1]
+```
+
 ## Layout
 
 ```
