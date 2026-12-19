@@ -1,0 +1,44 @@
+# Separation of Duties matrix.
+# Entitlements are matched case-insensitively by name, or by "application:entitlement".
+rules:
+  - id: SOD-001
+    name: Invoice creation and payment approval
+    conflicting_entitlements:
+      - AP_INVOICE_CREATE
+      - AP_PAYMENT_APPROVE
+    severity: critical
+    description: The same person can create a payable invoice and approve its payment.
+
+  - id: SOD-002
+    name: Vendor maintenance and payment execution
+    conflicting_entitlements:
+      - VENDOR_MASTER_MAINTAIN
+      - AP_PAYMENT_RUN
+    severity: critical
+    description: The same person can change vendor bank details and release payments.
+
+  - id: SOD-003
+    name: Journal entry and journal approval
+    conflicting_entitlements:
+      - GL_JOURNAL_POST
+      - GL_JOURNAL_APPROVE
+    severity: high
+    description: The same person can post and approve general ledger journals.
+
+  - id: SOD-004
+    name: Purchase order creation and goods receipt
+    conflicting_entitlements:
+      - PURCHASE_ORDER_CREATE
+      - GOODS_RECEIPT_POST
+    severity: medium
+    description: The same person can order goods and confirm their receipt.
+
+  - id: SOD-005
+    name: Identity administration and privileged access approval
+    side_a:
+      - SailPoint IIQ:System Administrator
+      - Okta:Okta Administrators
+    side_b:
+      - Active Directory:Domain Admins
+    severity: high
+    description: The same person administers the identity platform and holds directory admin rights.

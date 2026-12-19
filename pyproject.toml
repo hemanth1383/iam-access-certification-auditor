@@ -1,0 +1,16 @@
+[project]
+name = "iam-access-certification-auditor"
+version = "1.0.0"
+description = "Access certification auditor for identity and entitlement exports"
+requires-python = ">=3.10"
+dependencies = ["pyyaml>=6.0"]
+
+[project.scripts]
+iam-auditor = "iam_auditor.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["iam_auditor"]

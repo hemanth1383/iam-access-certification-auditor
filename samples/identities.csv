@@ -1,0 +1,13 @@
+identity_id,username,display_name,email,department,manager,employment_status,termination_date,identity_type
+E1001,amorgan,Alex Morgan,alex.morgan@examplecorp.com,Finance,Priya Shah,Active,,employee
+E1002,jchen,Jordan Chen,jordan.chen@examplecorp.com,Finance,Priya Shah,Active,,employee
+E1003,spatel,Sam Patel,sam.patel@examplecorp.com,Information Technology,Marcus Lee,Terminated,2026-10-30,employee
+E1004,lnguyen,Linh Nguyen,linh.nguyen@examplecorp.com,Procurement,Dana Brooks,Active,,employee
+E1005,rwilson,Riley Wilson,riley.wilson@examplecorp.com,Information Technology,Marcus Lee,Active,,employee
+E1006,tkim,Taylor Kim,taylor.kim@examplecorp.com,Human Resources,Elena Garcia,Terminated,2026-11-14,contractor
+E1007,drossi,Dana Rossi,dana.rossi@examplecorp.com,Procurement,Dana Brooks,Active,,employee
+E1008,mokafor,Morgan Okafor,morgan.okafor@examplecorp.com,Finance,Priya Shah,Active,,employee
+E1009,cbrown,Casey Brown,casey.brown@examplecorp.com,Sales,Victor Huang,Active,,employee
+E1010,asingh,Avery Singh,avery.singh@examplecorp.com,Information Technology,Marcus Lee,Active,,employee
+E1011,pgomez,Parker Gomez,parker.gomez@examplecorp.com,Warehouse,Nina Alvarez,Active,,employee
+E1012,hclark,Harper Clark,harper.clark@examplecorp.com,Finance,Priya Shah,Active,,service

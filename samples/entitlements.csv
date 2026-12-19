@@ -1,0 +1,53 @@
+identity_id,account_name,application,entitlement,account_status,privileged,last_login,granted_date
+E1001,amorgan,Active Directory,Finance-Users,active,no,2026-12-10,2021-03-01
+E1001,amorgan.sap,SAP ERP,AP_INVOICE_CREATE,active,no,2026-12-08,2021-03-01
+E1001,amorgan.sap,SAP ERP,AP_PAYMENT_APPROVE,active,yes,2026-12-08,2022-06-15
+E1002,jchen,Active Directory,Finance-Users,active,no,2026-12-11,2020-09-12
+E1002,jchen.sap,SAP ERP,AP_INVOICE_CREATE,active,no,2026-12-09,2020-09-12
+E1002,jchen.sap,SAP ERP,GL_JOURNAL_POST,active,no,2026-12-09,2021-01-20
+E1003,spatel,Active Directory,IT-Admins,active,yes,2026-11-02,2019-05-05
+E1003,spatel,Okta,Okta Administrators,active,yes,2026-10-28,2019-05-05
+E1003,spatel,AWS IAM,AdministratorAccess,disabled,yes,2026-10-25,2020-02-10
+E1004,lnguyen,Active Directory,Procurement-Users,active,no,2026-12-05,2022-02-14
+E1004,lnguyen.sap,SAP ERP,VENDOR_MASTER_MAINTAIN,active,yes,2026-12-04,2022-02-14
+E1004,lnguyen.sap,SAP ERP,AP_PAYMENT_RUN,active,yes,2026-12-04,2023-04-01
+E1005,rwilson,Active Directory,Domain Admins,active,yes,2026-07-15,2018-11-01
+E1005,rwilson,AWS IAM,IAM-Administrators,active,yes,2026-12-12,2021-08-09
+E1005,rwilson.vpn,VPN,VPN-Admins,active,yes,,2022-01-17
+E1006,tkim,Active Directory,HR-Users,disabled,no,2026-11-10,2024-06-03
+E1006,tkim.hr,Workday,HR_EMPLOYEE_ADMIN,active,yes,2026-11-12,2024-06-03
+E1007,drossi,Active Directory,Procurement-Users,active,no,2026-12-01,2021-07-19
+E1007,drossi.sap,SAP ERP,PURCHASE_ORDER_CREATE,active,no,2026-12-01,2021-07-19
+E1007,drossi.sap,SAP ERP,GOODS_RECEIPT_POST,active,no,2026-12-01,2021-07-19
+E1008,mokafor,Active Directory,Finance-Users,active,no,2026-12-10,2020-04-06
+E1008,mokafor.sap,SAP ERP,GL_JOURNAL_POST,active,no,2026-12-10,2020-04-06
+E1008,mokafor.sap,SAP ERP,GL_JOURNAL_APPROVE,active,yes,2026-12-10,2023-09-01
+E1009,cbrown,Active Directory,Sales-Users,active,no,2026-12-12,2023-01-09
+E1009,cbrown.crm,Salesforce,Sales-Rep,active,no,2026-12-12,2023-01-09
+E1010,asingh,Active Directory,IT-Support,active,no,2026-12-11,2019-10-21
+E1010,asingh,App-01,Role-App-01,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-02,Role-App-02,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-03,Role-App-03,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-04,Role-App-04,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-05,Role-App-05,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-06,Role-App-06,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-07,Role-App-07,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-08,Role-App-08,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-09,Role-App-09,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-10,Role-App-10,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-11,Role-App-11,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-12,Role-App-12,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-13,Role-App-13,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-14,Role-App-14,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-15,Role-App-15,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-16,Role-App-16,active,no,2026-12-11,2020-01-15
+E1010,asingh,App-17,Role-App-17,active,no,2026-12-11,2020-01-15
+E1010,asingh,Active Directory,Server-Operators,active,yes,2026-12-11,2021-05-05
+E1010,asingh,AWS IAM,PowerUserAccess,active,yes,2026-12-11,2021-05-05
+E1010,asingh,Okta,Help Desk Administrators,active,yes,2026-12-10,2022-03-03
+E1010,asingh,SailPoint IIQ,System Administrator,active,yes,2026-12-09,2022-03-03
+E1011,pgomez,Active Directory,Warehouse-Users,active,no,2026-12-07,2022-08-22
+E1011,legacy_wh_svc,Warehouse Management,WMS-Operators,active,no,2026-09-30,2017-02-01
+,svc_backup_old,Active Directory,Backup Operators,active,yes,2026-05-02,2016-06-01
+E1012,svc_fin_batch,SAP ERP,GL_JOURNAL_POST,active,no,2026-12-13,2020-01-01
+E1012,svc_fin_batch,Active Directory,Service-Accounts,active,no,2026-12-13,2020-01-01
